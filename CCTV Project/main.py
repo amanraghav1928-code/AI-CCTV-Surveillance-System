@@ -11,9 +11,9 @@ USE_WEBCAM = False
 CONFIDENCE = 0.45
 SKIP_FRAMES = 2
 
-EMAIL_SENDER   = "amanraghav1928@gmail.com"
-EMAIL_PASSWORD = "xlirsxfiwuqnbrpy"
-EMAIL_RECEIVER = "amanraghav1928@gmail.com"
+EMAIL_SENDER   = "SENDERS GMAIL ADDRESS"
+EMAIL_PASSWORD = "YOUR_APP_PASSWORD"
+EMAIL_RECEIVER = "RECIEVERS GMAIL ADDRESS"
 
 # ---------------- EMAIL ----------------
 def send_email(msg):
